@@ -3,7 +3,7 @@
   "schema_version": 1,
   "methodology_version": "2.1.0",
   "dataset_mode": "live",
-  "built_at": "2026-12-10T22:28:51.044281+00:00",
+  "built_at": "2026-12-11T23:13:14.725391+00:00",
   "files": {
     "config/agency_ratings.yaml": {
       "sha256": "6ef2cd25b0af800633a0cb0f6e63ed96681ab0364806a7383b2d116e8ae73ec6",
@@ -22,7 +22,7 @@
       "size_bytes": 19133
     },
     "data/processed/data_metadata.json": {
-      "sha256": "f3163750c4ebfd8081f931b23c691dc53cd5fffb39a763a2bbe9c130b3069bd9",
+      "sha256": "edb41ec60d1c5a3b3dc7ba0406ff82c7c06b01391e4f6018ac1e67ba6649f1f9",
       "size_bytes": 661
     },
     "data/processed/panel_wide.csv": {
@@ -77,7 +77,7 @@
   },
   "signoff": {
     "signed_by": "pipeline-bot",
-    "signed_at": "2026-12-10T22:28:51.201895+00:00",
+    "signed_at": "2026-12-11T23:13:14.853448+00:00",
     "notes": ""
   }
 }
