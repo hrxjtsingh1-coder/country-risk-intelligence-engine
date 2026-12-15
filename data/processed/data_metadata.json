@@ -1,9 +1,9 @@
 {
-  "run_id": "live-20261213T205237Z",
+  "run_id": "live-20261215T002734Z",
   "mode": "LIVE",
-  "started_at": "2026-12-13T20:52:37.963195+00:00",
-  "completed_at": "2026-12-13T20:58:31.083926+00:00",
-  "retrieved_at": "2026-12-13T20:58:31.083932+00:00",
+  "started_at": "2026-12-15T00:27:34.080788+00:00",
+  "completed_at": "2026-12-15T00:34:20.750516+00:00",
+  "retrieved_at": "2026-12-15T00:34:20.750523+00:00",
   "requested_period": "2026",
   "latest_available_observation": 2026,
   "country_count": 23,
